@@ -1978,3 +1978,7 @@
 - Focus: Rate limiting strategies for APIs
 - Notes: Refined approach for production readiness.
 
+## Sat Dec  5 05:26:33 UTC 2026
+- Focus: Kafka vs RabbitMQ tradeoffs
+- Notes: Considered tradeoffs between consistency and availability.
+
