@@ -2022,3 +2022,7 @@
 - Focus: Kafka vs RabbitMQ tradeoffs
 - Notes: Identified possible scaling bottlenecks.
 
+## Sun Dec 13 03:36:48 UTC 2026
+- Focus: Idempotency in distributed systems
+- Notes: Considered tradeoffs between consistency and availability.
+
