@@ -2090,3 +2090,7 @@
 - Focus: Payment fraud detection edge cases
 - Notes: Considered tradeoffs between consistency and availability.
 
+## Wed Dec 23 04:12:17 UTC 2026
+- Focus: Kafka vs RabbitMQ tradeoffs
+- Notes: Explored failure scenarios and mitigation strategies.
+
