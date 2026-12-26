@@ -2118,3 +2118,7 @@
 - Focus: Kafka vs RabbitMQ tradeoffs
 - Notes: Refined approach for production readiness.
 
+## Sat Dec 26 17:10:46 UTC 2026
+- Focus: Idempotency in distributed systems
+- Notes: Identified possible scaling bottlenecks.
+
