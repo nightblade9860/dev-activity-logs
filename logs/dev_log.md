@@ -2114,3 +2114,7 @@
 - Focus: Idempotency in distributed systems
 - Notes: Refined approach for production readiness.
 
+## Sat Dec 26 03:57:53 UTC 2026
+- Focus: Kafka vs RabbitMQ tradeoffs
+- Notes: Refined approach for production readiness.
+
