@@ -2154,3 +2154,7 @@
 - Focus: Idempotency in distributed systems
 - Notes: Considered tradeoffs between consistency and availability.
 
+## Thu Dec 31 04:31:27 UTC 2026
+- Focus: Kafka vs RabbitMQ tradeoffs
+- Notes: Explored failure scenarios and mitigation strategies.
+
