@@ -2170,3 +2170,7 @@
 - Focus: Rate limiting strategies for APIs
 - Notes: Considered tradeoffs between consistency and availability.
 
+## Sat Jan  2 04:15:15 UTC 2027
+- Focus: Kafka vs RabbitMQ tradeoffs
+- Notes: Identified possible scaling bottlenecks.
+
